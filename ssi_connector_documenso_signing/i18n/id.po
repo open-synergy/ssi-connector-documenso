@@ -1,0 +1,1091 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_connector_documenso_signing
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-connector-"
+"documenso-14/ssi_connector_documenso_signing/id/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: id\n"
+"PO-Revision-Date: 2026-12-29 15:48+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__signer_count
+msgid "# Signers"
+msgstr "Jumlah Penanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/mixin_documenso_signing_approval.py:0
+#, python-format
+msgid "%s %s approved via Documenso signing"
+msgstr "%s %s disetujui melalui penandatanganan Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/mixin_documenso_signing_approval.py:0
+#, python-format
+msgid "%s %s rejected — Documenso signing was cancelled"
+msgstr "%s %s ditolak — penandatanganan Documenso dibatalkan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_needaction
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__active_approval_ids
+msgid "Active Approvals"
+msgstr "Persetujuan Aktif"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__active_approver_partner_ids
+msgid "Active Partners"
+msgstr "Mitra Aktif"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__active_approver_user_ids
+msgid "Active Users"
+msgstr "Pengguna Aktif"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__activity_ids
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__activity_state
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid ""
+"All signers have completed signing. The signed PDF has been downloaded."
+msgstr ""
+"Semua penanda tangan telah selesai menandatangani. PDF bertanda tangan telah "
+"diunduh."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__allowed_py3o_report_ids
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__allowed_py3o_report_ids
+msgid "Allowed Py3o Reports"
+msgstr "Laporan Py3o yang Diizinkan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__approval_template_id
+msgid "Approval Configuration"
+msgstr "Konfigurasi Persetujuan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__approval_signature_request_id
+msgid "Approval Signature Request"
+msgstr "Permintaan Tanda Tangan Persetujuan"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.documenso_signing_approval_page
+msgid "Approval Signing Request"
+msgstr "Permintaan Penandatanganan Persetujuan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model,name:ssi_connector_documenso_signing.model_approval_template
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__approval_template_id
+msgid "Approval Template"
+msgstr "Templat Persetujuan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__approval_ids
+msgid "Approvals"
+msgstr "Persetujuan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__approved
+msgid "Approved"
+msgstr "Disetujui"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_signer__role__approver
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signing_template_signer__role__approver
+msgid "Approver"
+msgstr "Penyetuju"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_search
+msgid "Backend"
+msgstr "Backend"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_signer__role__cc
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signing_template_signer__role__cc
+msgid "CC (Copy)"
+msgstr "CC (Tembusan)"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid "Cancel"
+msgstr "Batalkan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_request__state__cancelled
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_signer__signing_status__cancelled
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_search
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid "Check Status"
+msgstr "Periksa Status"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__company_id
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_signer__partner_id
+msgid "Contact who will sign the document."
+msgstr "Kontak yang akan menandatangani dokumen."
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.create_documenso_signature_request_view_form
+msgid "Create"
+msgstr "Buat"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model,name:ssi_connector_documenso_signing.model_create_documenso_signature_request
+msgid "Create Documenso Signature Request"
+msgstr "Buat Permintaan Tanda Tangan Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/mixin_documenso_signing.py:0
+#: model:ir.actions.act_window,name:ssi_connector_documenso_signing.create_documenso_signature_request_action
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.create_documenso_signature_request_view_form
+#, python-format
+msgid "Create Signing Request"
+msgstr "Buat Permintaan Penandatanganan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request__create_uid
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__create_uid
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__create_uid
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__create_uid
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request__create_date
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__create_date
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__create_date
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__create_date
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_signer__signature_height
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template_signer__signature_height
+msgid ""
+"Custom height of the signature field as a percentage of the page height "
+"(0–100). Leave at 0 to use the default minimum of 3%."
+msgstr ""
+"Tinggi khusus bidang tanda tangan sebagai persentase tinggi halaman (0–100). "
+"Biarkan 0 untuk memakai minimum bawaan sebesar 3%."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_signer__signature_width
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template_signer__signature_width
+msgid ""
+"Custom width of the signature field as a percentage of the page width "
+"(0–100). Leave at 0 to use the default minimum of 15%."
+msgstr ""
+"Lebar khusus bidang tanda tangan sebagai persentase lebar halaman (0–100). "
+"Biarkan 0 untuk memakai minimum bawaan sebesar 15%."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_signer__signing_status__declined
+msgid "Declined"
+msgstr "Ditolak"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.create_documenso_signature_request_view_form
+msgid "Discard"
+msgstr "Buang"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_approval_template__display_name
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request__display_name
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__display_name
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__display_name
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__display_name
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__display_name
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing__display_name
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+#, python-format
+msgid "Documenso"
+msgstr "Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request__backend_id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__backend_id
+msgid "Documenso Backend"
+msgstr "Backend Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__documenso_document_id
+msgid "Documenso Document ID"
+msgstr "ID Dokumen Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__documenso_recipient_id
+msgid "Documenso Recipient ID"
+msgstr "ID Penerima Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model,name:ssi_connector_documenso_signing.model_documenso_signature_request
+msgid "Documenso Signature Request"
+msgstr "Permintaan Tanda Tangan Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model,name:ssi_connector_documenso_signing.model_documenso_signature_signer
+msgid "Documenso Signature Signer"
+msgstr "Penanda Tangan Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.approval_template_view_form_documenso
+msgid "Documenso Signing"
+msgstr "Penandatanganan Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model,name:ssi_connector_documenso_signing.model_documenso_signing_template
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_approval_template__documenso_signing_template_id
+msgid "Documenso Signing Template"
+msgstr "Templat Penandatanganan Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:res.groups,name:ssi_connector_documenso_signing.documenso_signing_template_group
+msgid "Documenso Signing Template Configurator"
+msgstr "Konfigurator Templat Penandatanganan Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model,name:ssi_connector_documenso_signing.model_documenso_signing_template_signer
+msgid "Documenso Signing Template Signer"
+msgstr "Penanda Tangan Templat Penandatanganan Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Documenso did not return a document ID. Response: %s"
+msgstr "Documenso tidak mengembalikan ID dokumen. Respons: %s"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.actions.server,name:ssi_connector_documenso_signing.ir_cron_documenso_update_signature_status_ir_actions_server
+#: model:ir.cron,cron_name:ssi_connector_documenso_signing.ir_cron_documenso_update_signature_status
+#: model:ir.cron,name:ssi_connector_documenso_signing.ir_cron_documenso_update_signature_status
+msgid "Documenso: Update Signature Status"
+msgstr "Documenso: Perbarui Status Tanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.documenso_signing_template_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid "Document"
+msgstr "Dokumen"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Document Signed"
+msgstr "Dokumen Ditandatangani"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Document is still awaiting signatures. Current status: %s"
+msgstr "Dokumen masih menunggu tanda tangan. Status saat ini: %s"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Document queued for sending to Documenso."
+msgstr "Dokumen masuk antrean untuk dikirim ke Documenso."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_request__state__draft
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_search
+msgid "Draft"
+msgstr "Draf"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__partner_email
+msgid "Email"
+msgstr "Email"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_signer__documenso_recipient_id
+msgid "External ID of this recipient on Documenso."
+msgstr "ID eksternal penerima ini di Documenso."
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Failed to retrieve status from Documenso: %s"
+msgstr "Gagal mengambil status dari Documenso: %s"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__activity_type_icon
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome, misalnya fa-tasks"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid "Generate PDF"
+msgstr "Buat PDF"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__pdf_file
+msgid "Generated PDF"
+msgstr "PDF yang Dihasilkan"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_search
+msgid "Group By"
+msgstr "Kelompokkan Berdasarkan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_approval_template__id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request__id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing__id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__activity_exception_icon
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menandai aktivitas pengecualian."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__message_needaction
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__message_unread
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__message_needaction
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__message_has_error
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid "Internal notes…"
+msgstr "Catatan internal…"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_is_follower
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_approval_template____last_update
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request____last_update
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request____last_update
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer____last_update
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template____last_update
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer____last_update
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing____last_update
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request__write_uid
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__write_uid
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__write_uid
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__write_uid
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request__write_date
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__write_date
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__write_date
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__write_date
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data nonaktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master nonaktif tetap dapat dilihat\n"
+"* Atur data master sebagai nonaktif jika data master tidak lagi diperlukan,\n"
+"tetapi data master sudah digunakan pada transaksi"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengenal unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengenal unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Templat urutan harus diatur untuk menjalankan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan diberi kode otomatis"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_has_error
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_ids
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model,name:ssi_connector_documenso_signing.model_mixin_documenso_signing
+msgid "Mixin Object for Documenso Signing"
+msgstr "Objek Mixin untuk Penandatanganan Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model,name:ssi_connector_documenso_signing.model_mixin_documenso_signing_approval
+msgid "Mixin Object for Documenso Signing Approval"
+msgstr "Objek Mixin untuk Persetujuan Penandatanganan Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__need_validation
+msgid "Need Validation"
+msgstr "Perlu Validasi"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.documenso_signing_approval_page
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.documenso_signing_page
+msgid "New Signing Request"
+msgstr "Permintaan Penandatanganan Baru"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__activity_summary
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__activity_type_id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__next_approval_ids
+msgid "Next Approvals"
+msgstr "Persetujuan Berikutnya"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__note
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid "Notes"
+msgstr "Catatan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing__signature_request_count
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__signature_request_count
+msgid "Num. of Signature Requests"
+msgstr "Jumlah Permintaan Tanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah galat"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__message_needaction_counter
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__message_has_error_counter
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__message_unread_counter
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Only cancelled requests can be reset to draft."
+msgstr "Hanya permintaan yang dibatalkan yang dapat dikembalikan ke draf."
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Only draft or sent requests can be cancelled."
+msgstr "Hanya permintaan draf atau terkirim yang dapat dibatalkan."
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Only draft requests can be sent to Documenso."
+msgstr "Hanya permintaan draf yang dapat dikirim ke Documenso."
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.documenso_signing_approval_page
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.documenso_signing_page
+msgid "Open Signature Requests"
+msgstr "Permintaan Tanda Tangan Terbuka"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_signer__signing_status__opened
+msgid "Opened"
+msgstr "Dibuka"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_signer__signing_order
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template_signer__signing_order
+msgid ""
+"Order in which this signer should sign. Lower numbers sign first. Use the "
+"same number for parallel signing."
+msgstr ""
+"Urutan penanda tangan ini harus menandatangani. Angka yang lebih kecil "
+"menandatangani lebih dulu. Gunakan angka yang sama untuk penandatanganan "
+"paralel."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__pdf_filename
+msgid "PDF Filename"
+msgstr "Nama Berkas PDF"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__partner_code
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.documenso_signing_template_view_form
+msgid "Partner Python Code"
+msgstr "Kode Python Mitra"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_signer__signing_status__pending
+msgid "Pending"
+msgstr "Menunggu"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Please add at least one signer."
+msgstr "Tambahkan minimal satu penanda tangan."
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Please select a Py3o Report first."
+msgstr "Pilih Laporan Py3o terlebih dahulu."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__py3o_report_id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__py3o_report_id
+msgid "Py3o Report"
+msgstr "Laporan Py3o"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template_signer__partner_code
+msgid ""
+"Python expression that resolves to the res.partner for this signer.\n"
+"Available variables:\n"
+"  - document : the source record (env[res_model].browse(res_id) of the signature request)\n"
+"  - env      : Odoo Environment\n"
+"  - time, datetime, dateutil, timezone, float_compare, b64encode, b64decode\n"
+"\n"
+"Examples:\n"
+"  document.partner_id\n"
+"  document.employee_id.user_id.partner_id\n"
+"  env.ref('base.res_partner_1')\n"
+"  env['res.partner'].browse(42)"
+msgstr ""
+"Ekspresi Python yang menghasilkan res.partner untuk penanda tangan ini.\n"
+"Variabel yang tersedia:\n"
+"  - document : record sumber (env[res_model].browse(res_id) dari permintaan "
+"tanda tangan)\n"
+"  - env      : Environment Odoo\n"
+"  - time, datetime, dateutil, timezone, float_compare, b64encode, b64decode\n"
+"\n"
+"Contoh:\n"
+"  document.partner_id\n"
+"  document.employee_id.user_id.partner_id\n"
+"  env.ref('base.res_partner_1')\n"
+"  env['res.partner'].browse(42)"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__rejected
+msgid "Rejected"
+msgstr "Ditolak"
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid "Reset to Draft"
+msgstr "Kembalikan ke Draf"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__activity_user_id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__role
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__role
+msgid "Role"
+msgstr "Peran"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__signing_template_id
+msgid ""
+"Select a signing template to auto-fill source model, report, and signers."
+msgstr ""
+"Pilih templat penandatanganan untuk mengisi otomatis model sumber, laporan, "
+"dan penanda tangan."
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid "Send to Documenso"
+msgstr "Kirim ke Documenso"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_request__state__sent
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_signer__signing_status__sent
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_search
+msgid "Sent"
+msgstr "Terkirim"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__signature_anchor
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__signature_anchor
+msgid "Signature Anchor"
+msgstr "Anchor Tanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__signature_height
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__signature_height
+msgid "Signature Height (%)"
+msgstr "Tinggi Tanda Tangan (%)"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/wizards/create_documenso_signature_request.py:0
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__request_id
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+#, python-format
+msgid "Signature Request"
+msgstr "Permintaan Tanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: model:res.groups,name:ssi_connector_documenso_signing.documenso_signature_request_user_group
+msgid "Signature Request User"
+msgstr "Pengguna Permintaan Tanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/mixin_documenso_signing.py:0
+#: model:ir.actions.act_window,name:ssi_connector_documenso_signing.action_documenso_signature_request
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing__signature_request_ids
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__signature_request_ids
+#: model:ir.ui.menu,name:ssi_connector_documenso_signing.menu_documenso_signature_requests
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.documenso_signing_approval_page
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.documenso_signing_page
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_search
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_tree
+#, python-format
+msgid "Signature Requests"
+msgstr "Permintaan Tanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__signature_width
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__signature_width
+msgid "Signature Width (%)"
+msgstr "Lebar Tanda Tangan (%)"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_request__state__signed
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_signer__signing_status__signed
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_search
+msgid "Signed"
+msgstr "Ditandatangani"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__signed_pdf_file
+msgid "Signed PDF"
+msgstr "PDF Bertanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__signed_pdf_filename
+msgid "Signed PDF Filename"
+msgstr "Nama Berkas PDF Bertanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__partner_id
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_signer__role__signer
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signing_template_signer__role__signer
+msgid "Signer"
+msgstr "Penanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__signer_template_ids
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.documenso_signing_template_view_form
+msgid "Signer Templates"
+msgstr "Templat Penanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__signer_ids
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid "Signers"
+msgstr "Penanda Tangan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.ui.menu,name:ssi_connector_documenso_signing.menu_documenso_signing
+msgid "Signing"
+msgstr "Penandatanganan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__signing_order
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__signing_order
+msgid "Signing Order"
+msgstr "Urutan Penandatanganan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_signer__signing_status
+msgid "Signing Status"
+msgstr "Status Penandatanganan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request__signing_template_id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__signing_template_id
+msgid "Signing Template"
+msgstr "Templat Penandatanganan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.actions.act_window,name:ssi_connector_documenso_signing.action_documenso_signing_template
+#: model:ir.ui.menu,name:ssi_connector_documenso_signing.menu_documenso_signing_templates
+msgid "Signing Templates"
+msgstr "Templat Penandatanganan"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request__res_model
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__res_model
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__res_model
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_search
+msgid "Source Model"
+msgstr "Model Sumber"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__res_name
+msgid "Source Record"
+msgstr "Record Sumber"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_create_documenso_signature_request__res_id
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__res_id
+msgid "Source Record ID"
+msgstr "ID Record Sumber"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Source record %s (id=%s) no longer exists."
+msgstr "Record sumber %s (id=%s) sudah tidak ada."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__state
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_search
+msgid "Status"
+msgstr "Status"
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "Status Updated"
+msgstr "Status Diperbarui"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__activity_state
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Batas waktu sudah lewat\n"
+"Hari Ini: Tanggal aktivitas hari ini\n"
+"Terjadwal: Aktivitas mendatang."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__res_model
+msgid ""
+"Technical name of the Odoo model that owns the document (e.g. sale.order, "
+"account.move)."
+msgstr "Nama teknis model Odoo pemilik dokumen (mis. sale.order, account.move)."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__res_model
+msgid ""
+"Technical name of the Odoo model this template applies to (e.g. sale.order, "
+"account.move)."
+msgstr ""
+"Nama teknis model Odoo tempat templat ini berlaku (mis. sale.order, "
+"account.move)."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template_signer__template_id
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid "Template"
+msgstr "Templat"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_signer__signature_anchor
+msgid ""
+"Text placeholder in the py3o template that Documenso will use to position "
+"the signature field. E.g. {{SIGN_1}}, {{SIGN_DIRECTOR}}, "
+"{{SIGN_<partner_id>}}. Must be unique per signer within the same document."
+msgstr ""
+"Placeholder teks pada templat py3o yang akan digunakan Documenso untuk "
+"memosisikan bidang tanda tangan. Mis. {{SIGN_1}}, {{SIGN_DIRECTOR}}, {"
+"{SIGN_<partner_id>}}. Harus unik untuk setiap penanda tangan dalam dokumen "
+"yang sama."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template_signer__signature_anchor
+msgid ""
+"Text placeholder in the py3o template that Documenso will use to position "
+"the signature field. E.g. {{SIGN_1}}, {{SIGN_DIRECTOR}}."
+msgstr ""
+"Placeholder teks pada templat py3o yang akan digunakan Documenso untuk "
+"memosisikan bidang tanda tangan. Mis. {{SIGN_1}}, {{SIGN_DIRECTOR}}."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__py3o_report_id
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__py3o_report_id
+msgid ""
+"The py3o report action used to generate the PDF document. Only py3o reports "
+"with PDF output are listed."
+msgstr ""
+"Aksi laporan py3o yang digunakan untuk membuat dokumen PDF. Hanya laporan "
+"py3o dengan keluaran PDF yang ditampilkan."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_signer__role
+msgid "The role this contact plays in the signing process."
+msgstr "Peran kontak ini dalam proses penandatanganan."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__approval_signature_request_id
+msgid ""
+"The specific signature request used to determine approval status. Set "
+"automatically when the approval template uses a Documenso signing template. "
+"Other signature requests on this document are not affected."
+msgstr ""
+"Permintaan tanda tangan tertentu yang digunakan untuk menentukan status "
+"persetujuan. Diisi otomatis ketika templat persetujuan menggunakan templat "
+"penandatanganan Documenso. Permintaan tanda tangan lain pada dokumen ini "
+"tidak terpengaruh."
+
+#. module: ssi_connector_documenso_signing
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso_signing.view_documenso_signature_request_form
+msgid ""
+"This will generate the PDF and send it to Documenso for signing. Continue?"
+msgstr ""
+"Tindakan ini akan membuat PDF dan mengirimkannya ke Documenso untuk "
+"ditandatangani. Lanjutkan?"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian yang tercatat."
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_unread
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_mixin_documenso_signing_approval__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signature_signer__role__viewer
+#: model:ir.model.fields.selection,name:ssi_connector_documenso_signing.selection__documenso_signing_template_signer__role__viewer
+msgid "Viewer"
+msgstr "Penampil"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signature_request__website_message_ids
+#: model:ir.model.fields,field_description:ssi_connector_documenso_signing.field_documenso_signing_template__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signature_request__website_message_ids
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_documenso_signing_template__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_connector_documenso_signing
+#: model:ir.model.fields,help:ssi_connector_documenso_signing.field_approval_template__documenso_signing_template_id
+msgid ""
+"When set, the approval process will be replaced by a Documenso signature "
+"request created from this template. Approval is considered complete when all"
+" signature requests are in 'signed' state."
+msgstr ""
+"Jika diisi, proses persetujuan akan digantikan oleh permintaan tanda tangan "
+"Documenso yang dibuat dari templat ini. Persetujuan dianggap selesai ketika "
+"semua permintaan tanda tangan berstatus 'signed'."
+
+#. module: ssi_connector_documenso_signing
+#: code:addons/ssi_connector_documenso_signing/models/documenso_signature_request.py:0
+#, python-format
+msgid "You can only check status for requests in 'Sent' state."
+msgstr ""
+"Anda hanya dapat memeriksa status untuk permintaan berstatus 'Terkirim'."

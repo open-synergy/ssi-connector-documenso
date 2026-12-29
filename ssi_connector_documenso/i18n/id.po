@@ -1,0 +1,199 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_connector_documenso
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-connector-"
+"documenso-14/ssi_connector_documenso/id/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: id\n"
+"PO-Revision-Date: 2026-12-29 15:48+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__api_key
+msgid "API Key"
+msgstr "Kunci API"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__version
+msgid "API Version"
+msgstr "Versi API"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,help:ssi_connector_documenso.field_documenso_backend__api_key
+msgid ""
+"API token generated from your Documenso account settings. Not required at "
+"the ORM level so that copy() can clear it without violating a NOT NULL "
+"constraint; the form view still marks it required for manual create/edit "
+"through the UI."
+msgstr ""
+"Token API yang dibuat dari pengaturan akun Documenso Anda. Tidak diwajibkan "
+"pada tingkat ORM agar copy() dapat mengosongkannya tanpa melanggar "
+"constraint NOT NULL; tampilan form tetap menandainya wajib untuk pembuatan/"
+"penyuntingan manual melalui UI."
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields.selection,name:ssi_connector_documenso.selection__documenso_backend__version__v1
+msgid "API v1"
+msgstr "API v1"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields.selection,name:ssi_connector_documenso.selection__documenso_backend__version__v2
+msgid "API v2"
+msgstr "API v2"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_connector_documenso
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso.view_documenso_backend_form
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso.view_documenso_backend_search
+msgid "Archived"
+msgstr "Diarsipkan"
+
+#. module: ssi_connector_documenso
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso.view_documenso_backend_form
+msgid "Backend Name"
+msgstr "Nama Backend"
+
+#. module: ssi_connector_documenso
+#: model:ir.ui.menu,name:ssi_connector_documenso.menu_documenso_backend
+msgid "Backends"
+msgstr "Backend"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__base_url
+msgid "Base URL"
+msgstr "URL Dasar"
+
+#. module: ssi_connector_documenso
+#: model:ir.ui.menu,name:ssi_connector_documenso.menu_documenso_binding
+msgid "Bindings"
+msgstr "Binding"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__company_id
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_connector_documenso
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso.view_documenso_backend_form
+msgid "Connection"
+msgstr "Koneksi"
+
+#. module: ssi_connector_documenso
+#: code:addons/ssi_connector_documenso/models/documenso_backend.py:0
+#, python-format
+msgid "Connection Test"
+msgstr "Uji Koneksi"
+
+#. module: ssi_connector_documenso
+#: code:addons/ssi_connector_documenso/models/documenso_backend.py:0
+#, python-format
+msgid "Could not connect to Documenso: %s"
+msgstr "Tidak dapat terhubung ke Documenso: %s"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_connector_documenso
+#: model:ir.ui.menu,name:ssi_connector_documenso.menu_documenso_root
+msgid "Documenso"
+msgstr "Documenso"
+
+#. module: ssi_connector_documenso
+#: code:addons/ssi_connector_documenso/models/documenso_backend.py:0
+#, python-format
+msgid "Documenso API error: %s"
+msgstr "Galat API Documenso: %s"
+
+#. module: ssi_connector_documenso
+#: model:ir.model,name:ssi_connector_documenso.model_documenso_backend
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso.view_documenso_backend_form
+msgid "Documenso Backend"
+msgstr "Backend Documenso"
+
+#. module: ssi_connector_documenso
+#: model:ir.actions.act_window,name:ssi_connector_documenso.action_documenso_backend
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso.view_documenso_backend_search
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso.view_documenso_backend_tree
+msgid "Documenso Backends"
+msgstr "Backend Documenso"
+
+#. module: ssi_connector_documenso
+#: model:ir.ui.menu,name:ssi_connector_documenso.menu_documenso_configuration
+msgid "Documenso Configuration"
+msgstr "Konfigurasi Documenso"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,help:ssi_connector_documenso.field_documenso_backend__base_url
+msgid "Documenso instance URL, e.g. https://app.documenso.com"
+msgstr "URL instans Documenso, mis. https://app.documenso.com"
+
+#. module: ssi_connector_documenso
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso.view_documenso_backend_form
+msgid "General"
+msgstr "Umum"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_connector_documenso
+#: model:ir.model.fields,field_description:ssi_connector_documenso.field_documenso_backend__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_connector_documenso
+#: code:addons/ssi_connector_documenso/models/documenso_backend.py:0
+#, python-format
+msgid "Successfully connected to Documenso!"
+msgstr "Berhasil terhubung ke Documenso!"
+
+#. module: ssi_connector_documenso
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso.view_documenso_backend_form
+msgid "Test Connection"
+msgstr "Uji Koneksi"
+
+#. module: ssi_connector_documenso
+#: model_terms:ir.ui.view,arch_db:ssi_connector_documenso.view_documenso_backend_form
+msgid "https://app.documenso.com"
+msgstr "https://app.documenso.com"
