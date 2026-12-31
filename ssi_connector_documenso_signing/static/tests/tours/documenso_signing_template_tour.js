@@ -24,23 +24,14 @@ odoo.define(
         // (odoo-development-ui-test patterns.md §A, same mechanic already used
         // by documenso_signature_request_tour.js for "Signature Requests").
         //
-        // TIMEOUT NOTE (applies to every dropdown/filter/action-menu step in
-        // this file, not just this block): PR #21 CI failed three times on the
-        // "test with OCB" job (never on "test with Odoo") at different
-        // dropdown/filter/action-menu steps each time -- "Enable the Archived
-        // filter", then "Open the Action menu" on two other tours, then
-        // "Enable the Archived filter" again on a later run
-        // (31768379014) -- while documenso_backend_tour.js's own "Enable the
-        // Archived filter" step (no explicit timeout either) stayed green on
-        // every run. The OCB image (ghcr.io/oca/oca-ci/py3.6-ocb14.0) boots
-        // far more addons than the plain Odoo image, and this file runs SIX
-        // sequential HttpSavepointCase tour sessions against a heavier form
-        // (mixin.master_data: chatter + a custom fields_view_get override) --
-        // so every dropdown/menu render in this file, not one specific step,
-        // is closer to the default 10000ms step timeout here than in lighter
-        // tours. Steps that open a dropdown, filter menu, action menu, or
-        // confirm dialog get an explicit 20000ms below; plain field fills and
-        // button clicks that never failed are left at the default.
+        // STALE-MARKER NOTE: "Signing Templates" is the landing menu of the
+        // Connector app, so clicking it reloads the IDENTICAL action. Every
+        // presence gate (breadcrumb title, list view, data rows) is already
+        // true on the old render, and whatever is clicked there is lost when
+        // the new controller is mounted. The menu click therefore marks the
+        // old control panel, and the next step waits for an unmarked one
+        // (odoo-development-ui-test patterns-advanced-gotchas.md §T). Raised
+        // step timeouts in this file are headroom, not the fix for that race.
         function openDocumensoSigningTemplateList() {
             return [
                 tour.stepUtils.showAppsMenuItem(),
@@ -54,6 +45,9 @@ odoo.define(
                     content: "Open the Documenso menu",
                     trigger:
                         '.o_menu_sections [data-menu-xmlid="ssi_connector_documenso.menu_documenso_root"]',
+                    // The landing list must be rendered before it can be marked
+                    // as stale by the next step.
+                    extra_trigger: ".o_list_view .o_data_row",
                     timeout: 20000,
                 },
                 {
@@ -61,15 +55,19 @@ odoo.define(
                     trigger:
                         '.o_menu_sections [data-menu-xmlid="ssi_connector_documenso_signing.menu_documenso_signing_templates"]',
                     timeout: 20000,
+                    run: function (actions) {
+                        // Instrumentation only: dies with the old controller.
+                        $(".o_control_panel").addClass("oe_tour_stale");
+                        actions.click();
+                    },
                 },
                 {
-                    // Gate: wait for the TARGET action to be installed, not just
-                    // for "a list is on screen" (odoo-development-ui-test
-                    // patterns.md §A).
+                    // Gate: an unmarked control panel only exists once the
+                    // identical reload has mounted its new controller.
                     content: "Signing Templates list is displayed",
                     trigger:
-                        ".o_control_panel .breadcrumb-item.active:contains(Signing Templates)",
-                    extra_trigger: ".o_list_view",
+                        ".o_control_panel:not(.oe_tour_stale) .breadcrumb-item.active:contains(Signing Templates)",
+                    extra_trigger: ".o_list_view .o_data_row",
                     timeout: 20000,
                     run: function () {
                         // Assertion only; do not trigger the default click
