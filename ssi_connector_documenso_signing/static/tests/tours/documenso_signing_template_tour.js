@@ -24,23 +24,14 @@ odoo.define(
         // (odoo-development-ui-test patterns.md §A, same mechanic already used
         // by documenso_signature_request_tour.js for "Signature Requests").
         //
-        // TIMEOUT NOTE (applies to every dropdown/filter/action-menu step in
-        // this file, not just this block): PR #21 CI failed three times on the
-        // "test with OCB" job (never on "test with Odoo") at different
-        // dropdown/filter/action-menu steps each time -- "Enable the Archived
-        // filter", then "Open the Action menu" on two other tours, then
-        // "Enable the Archived filter" again on a later run
-        // (31768379014) -- while documenso_backend_tour.js's own "Enable the
-        // Archived filter" step (no explicit timeout either) stayed green on
-        // every run. The OCB image (ghcr.io/oca/oca-ci/py3.6-ocb14.0) boots
-        // far more addons than the plain Odoo image, and this file runs SIX
-        // sequential HttpSavepointCase tour sessions against a heavier form
-        // (mixin.master_data: chatter + a custom fields_view_get override) --
-        // so every dropdown/menu render in this file, not one specific step,
-        // is closer to the default 10000ms step timeout here than in lighter
-        // tours. Steps that open a dropdown, filter menu, action menu, or
-        // confirm dialog get an explicit 20000ms below; plain field fills and
-        // button clicks that never failed are left at the default.
+        // STALE-MARKER NOTE: "Signing Templates" is the landing menu of the
+        // Connector app, so clicking it reloads the IDENTICAL action. Every
+        // presence gate (breadcrumb title, list view, data rows) is already
+        // true on the old render, and whatever is clicked there is lost when
+        // the new controller is mounted. The menu click therefore marks the
+        // old control panel, and the next step waits for an unmarked one
+        // (odoo-development-ui-test patterns-advanced-gotchas.md §T). Raised
+        // step timeouts in this file are headroom, not the fix for that race.
         function openDocumensoSigningTemplateList() {
             return [
                 tour.stepUtils.showAppsMenuItem(),
@@ -54,6 +45,9 @@ odoo.define(
                     content: "Open the Documenso menu",
                     trigger:
                         '.o_menu_sections [data-menu-xmlid="ssi_connector_documenso.menu_documenso_root"]',
+                    // The landing list must be rendered before it can be marked
+                    // as stale by the next step.
+                    extra_trigger: ".o_list_view .o_data_row",
                     timeout: 20000,
                 },
                 {
@@ -61,19 +55,82 @@ odoo.define(
                     trigger:
                         '.o_menu_sections [data-menu-xmlid="ssi_connector_documenso_signing.menu_documenso_signing_templates"]',
                     timeout: 20000,
+                    run: function (actions) {
+                        // Instrumentation only: dies with the old controller.
+                        $(".o_control_panel").addClass("oe_tour_stale");
+                        actions.click();
+                    },
                 },
                 {
-                    // Gate: wait for the TARGET action to be installed, not just
-                    // for "a list is on screen" (odoo-development-ui-test
-                    // patterns.md §A).
+                    // Gate: an unmarked control panel only exists once the
+                    // identical reload has mounted its new controller.
                     content: "Signing Templates list is displayed",
                     trigger:
-                        ".o_control_panel .breadcrumb-item.active:contains(Signing Templates)",
-                    extra_trigger: ".o_list_view",
+                        ".o_control_panel:not(.oe_tour_stale) .breadcrumb-item.active:contains(Signing Templates)",
+                    extra_trigger: ".o_list_view .o_data_row",
                     timeout: 20000,
                     run: function () {
                         // Assertion only; do not trigger the default click
                         // action.
+                    },
+                },
+            ];
+        }
+
+        // Select one list row, then wait until its checkbox is really ticked:
+        // the Action menu only exists once the selection has registered.
+        function selectRecordSteps(recordName, content) {
+            var selector =
+                ".o_data_row:contains(" +
+                recordName +
+                ") .o_list_record_selector input";
+            return [
+                {
+                    content: content,
+                    trigger: selector,
+                    timeout: 20000,
+                    run: function () {
+                        this.$anchor[0].click();
+                    },
+                },
+                {
+                    content: "Record checkbox is ticked",
+                    trigger: selector + ":checked",
+                    timeout: 20000,
+                    run: function () {
+                        // Assertion only; do not trigger the default click
+                        // action.
+                    },
+                },
+            ];
+        }
+
+        // Open the Action menu and click the item with exactly this label.
+        function actionMenuSteps(label) {
+            return [
+                {
+                    content: "Open the Action menu",
+                    trigger: ".o_cp_action_menus button:contains(Action)",
+                    timeout: 20000,
+                    run: function () {
+                        this.$anchor[0].click();
+                    },
+                },
+                {
+                    content: "Click " + label,
+                    // Matches only once the dropdown is open. The items are Owl
+                    // components, so match the EXACT label instead of
+                    // :contains(), which could pick another item as a substring
+                    // (odoo-development-ui-test patterns.md §I).
+                    trigger: ".o_cp_action_menus .o_menu_item a:visible",
+                    timeout: 20000,
+                    run: function () {
+                        var $item = $(".o_cp_action_menus .o_menu_item a").filter(
+                            function () {
+                                return $(this).text().trim() === label;
+                            }
+                        );
+                        $item[0].click();
                     },
                 },
             ];
@@ -334,40 +391,14 @@ odoo.define(
             [].concat(
                 // ── Flow 1 — Open the Signing Templates menu.
                 openDocumensoSigningTemplateList(),
+                // ── Flow 2 — Select the record to delete (checkbox).
+                selectRecordSteps(
+                    "TOUR DOCUMENSO SIGNING TEMPLATE Delete",
+                    "Select the record to delete"
+                ),
+                // ── Flow 3 — Click Action > Delete.
+                actionMenuSteps("Delete"),
                 [
-                    // ── Flow 2 — Select the record to delete (checkbox).
-                    {
-                        content: "Select the record to delete",
-                        trigger:
-                            ".o_data_row:contains(TOUR DOCUMENSO SIGNING TEMPLATE Delete) " +
-                            ".o_list_record_selector input",
-                        run: "click",
-                    },
-
-                    // ── Flow 3 — Click Action > Delete.
-                    {
-                        content: "Open the Action menu",
-                        trigger: ".o_cp_action_menus button:contains(Action)",
-                        timeout: 20000,
-                    },
-                    {
-                        content: "Click Delete",
-                        // The Action menu items are Owl components; match the
-                        // EXACT label instead of :contains(Delete), which
-                        // could pick a different item as a substring
-                        // (odoo-development-ui-test patterns.md §I).
-                        trigger: ".o_cp_action_menus .o_menu_item a",
-                        timeout: 20000,
-                        run: function () {
-                            var $delete = $(".o_cp_action_menus .o_menu_item a").filter(
-                                function () {
-                                    return $(this).text().trim() === "Delete";
-                                }
-                            );
-                            $delete[0].click();
-                        },
-                    },
-
                     // ── Flow 4 — Click OK to confirm.
                     {
                         content: "Confirm deletion",
@@ -401,36 +432,14 @@ odoo.define(
             [].concat(
                 // ── Flow 1 — Open the Signing Templates menu.
                 openDocumensoSigningTemplateList(),
+                // ── Flow 2 — Select the record to deactivate (checkbox).
+                selectRecordSteps(
+                    "TOUR DOCUMENSO SIGNING TEMPLATE Deactivate",
+                    "Select the record to deactivate"
+                ),
+                // ── Flow 3 — Click Action > Archive.
+                actionMenuSteps("Archive"),
                 [
-                    // ── Flow 2 — Select the record to deactivate (checkbox).
-                    {
-                        content: "Select the record to deactivate",
-                        trigger:
-                            ".o_data_row:contains(TOUR DOCUMENSO SIGNING TEMPLATE Deactivate) " +
-                            ".o_list_record_selector input",
-                        run: "click",
-                    },
-
-                    // ── Flow 3 — Click Action > Archive.
-                    {
-                        content: "Open the Action menu",
-                        trigger: ".o_cp_action_menus button:contains(Action)",
-                        timeout: 20000,
-                    },
-                    {
-                        content: "Click Archive",
-                        trigger: ".o_cp_action_menus .o_menu_item a",
-                        timeout: 20000,
-                        run: function () {
-                            var $archive = $(
-                                ".o_cp_action_menus .o_menu_item a"
-                            ).filter(function () {
-                                return $(this).text().trim() === "Archive";
-                            });
-                            $archive[0].click();
-                        },
-                    },
-
                     // ── Flow 4 — Click OK to confirm.
                     {
                         content: "Confirm the dialog",
@@ -480,55 +489,40 @@ odoo.define(
                         },
                     },
                     {
-                        // Raised timeout: this exact step failed on the OCB CI
-                        // job on PR #21 (runs 31767181081 and 31768379014)
-                        // while staying green on the Odoo job and in
-                        // documenso_backend_tour.js's own copy of this step --
-                        // see the TIMEOUT NOTE above
-                        // openDocumensoSigningTemplateList().
+                        // Raised timeout: headroom for the slower OCB CI image.
                         content: "Enable the Archived filter",
-                        trigger: ".o_filter_menu .o_menu_item a:contains(Archived)",
+                        // Matches only once the Filters dropdown is open.
+                        trigger:
+                            ".o_filter_menu .o_menu_item a:contains(Archived):visible",
                         timeout: 20000,
                         run: function () {
                             this.$anchor[0].click();
                         },
                     },
-
-                    // ── Flow 3 — Select the record to reactivate (checkbox).
                     {
-                        content: "Select the record to reactivate",
+                        content: "Archived record is listed",
                         trigger:
-                            ".o_data_row:contains(TOUR DOCUMENSO SIGNING TEMPLATE Activate) " +
-                            ".o_list_record_selector input",
-                        run: "click",
-                    },
-
-                    // ── Flow 4 — Click Action > Unarchive. There is no step
-                    // for a confirm dialog: 14.0 shows no dialog for
-                    // Unarchive (list_controller.js _getActionMenuItems --
-                    // only "Archive" wraps its callback in Dialog.confirm,
-                    // while "Unarchive" calls _toggleArchiveState(false)
-                    // directly), which is why the IK itself has no confirm
-                    // step for this action.
-                    {
-                        content: "Open the Action menu",
-                        trigger: ".o_cp_action_menus button:contains(Action)",
-                        timeout: 20000,
-                    },
-                    {
-                        content: "Click Unarchive",
-                        trigger: ".o_cp_action_menus .o_menu_item a",
+                            ".o_data_row:contains(TOUR DOCUMENSO SIGNING TEMPLATE Activate)",
                         timeout: 20000,
                         run: function () {
-                            var $unarchive = $(
-                                ".o_cp_action_menus .o_menu_item a"
-                            ).filter(function () {
-                                return $(this).text().trim() === "Unarchive";
-                            });
-                            $unarchive[0].click();
+                            // Assertion only; do not trigger the default click
+                            // action.
                         },
                     },
-
+                ],
+                // ── Flow 3 — Select the record to reactivate (checkbox).
+                selectRecordSteps(
+                    "TOUR DOCUMENSO SIGNING TEMPLATE Activate",
+                    "Select the record to reactivate"
+                ),
+                // ── Flow 4 — Click Action > Unarchive. There is no step for a
+                // confirm dialog: 14.0 shows no dialog for Unarchive
+                // (list_controller.js _getActionMenuItems -- only "Archive"
+                // wraps its callback in Dialog.confirm, while "Unarchive" calls
+                // _toggleArchiveState(false) directly), which is why the IK
+                // itself has no confirm step for this action.
+                actionMenuSteps("Unarchive"),
+                [
                     // ── Post-Condition — The record is restored and belongs
                     // to the default (active) list again. With the Archived
                     // filter still on, the visible proof is that the row
