@@ -489,12 +489,7 @@ odoo.define(
                         },
                     },
                     {
-                        // Raised timeout: this exact step failed on the OCB CI
-                        // job on PR #21 (runs 31767181081 and 31768379014)
-                        // while staying green on the Odoo job and in
-                        // documenso_backend_tour.js's own copy of this step --
-                        // see the TIMEOUT NOTE above
-                        // openDocumensoSigningTemplateList().
+                        // Raised timeout: headroom for the slower OCB CI image.
                         content: "Enable the Archived filter",
                         // Matches only once the Filters dropdown is open.
                         trigger:
