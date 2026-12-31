@@ -1,6 +1,6 @@
 # Cancel Documenso Signature Request
 
-> **Module:** ssi_connector_documenso_signing\
+> **Module:** `ssi_connector_documenso_signing`\
 > **Model:** `documenso.signature.request`\
 > **Menu:** Connector > Documenso > Signing > Signature Requests\
 > **Actor:** user in group `Signature Request User` (`documenso_signature_request_user_group`)\

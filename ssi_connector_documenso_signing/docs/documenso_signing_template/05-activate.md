@@ -1,6 +1,6 @@
 # Activate Documenso Signing Template
 
-> **Module:** ssi_connector_documenso_signing\
+> **Module:** `ssi_connector_documenso_signing`\
 > **Model:** `documenso.signing.template`\
 > **Menu:** Connector > Documenso > Signing > Signing Templates\
 > **Actor:** user in group `Connector Manager` (`connector.group_connector_manager`)\

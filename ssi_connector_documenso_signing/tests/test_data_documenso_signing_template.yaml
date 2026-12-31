@@ -249,3 +249,73 @@ scenarios:
           name:
             type: "value"
             expected: "Test Signing Template Access Updated"
+
+  - name: "Signer display name and name search"
+    steps:
+      - step: "Create template with two signers"
+        action: "create"
+        model: "documenso.signing.template"
+        save_as: "template"
+        values:
+          name: "Zeta Signer Naming Template"
+          code: "DST-TPL-SIGNERNAME-001"
+          res_model: "res.partner"
+          signer_template_ids:
+            - - 0
+              - 0
+              - role: "SIGNER"
+                signing_order: 1
+                signature_anchor: "{{ZETA_ANCHOR_ONE}}"
+                partner_code: "document.id"
+            - - 0
+              - 0
+              - role: "CC"
+                signing_order: 2
+                signature_anchor: "{{ZETA_ANCHOR_TWO}}"
+                partner_code: "document.id"
+      - step: "Find the first signer"
+        action: "search"
+        model: "documenso.signing.template.signer"
+        domain: [["signature_anchor", "=", "{{ZETA_ANCHOR_ONE}}"]]
+        save_as: "first_signer"
+        expect_count: 1
+      - step: "Assert display name of the first signer"
+        action: "assert"
+        target: "first_signer"
+        asserts:
+          display_name:
+            type: "value"
+            expected: "Zeta Signer Naming Template - Signer (1)"
+      # name_search returns (id, name) pairs: flatten them, keep the ids.
+      - step: "Name search on template name returns both signers"
+        action: "search"
+        model: "documenso.signing.template.signer"
+        domain:
+          - - "id"
+            - "in"
+            - "EVAL: sum(env['documenso.signing.template.signer'].name_search('Zeta
+              Signer Naming'), ())[::2]"
+        save_as: "by_template"
+        expect_count: 2
+      - step: "Name search on anchor returns one signer"
+        action: "search"
+        model: "documenso.signing.template.signer"
+        domain:
+          - - "id"
+            - "in"
+            - "EVAL:
+              sum(env['documenso.signing.template.signer'].name_search('ZETA_ANCHOR_ONE'),
+              ())[::2]"
+        save_as: "by_anchor"
+        expect_count: 1
+      - step: "Name search on unknown text returns nothing"
+        action: "search"
+        model: "documenso.signing.template.signer"
+        domain:
+          - - "id"
+            - "in"
+            - "EVAL:
+              sum(env['documenso.signing.template.signer'].name_search('Nonexistent
+              Signer Text'), ())[::2]"
+        save_as: "by_unknown"
+        expect_count: 0

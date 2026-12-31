@@ -2,7 +2,8 @@
 # Copyright 2026 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import fields, models
+from odoo import api, fields, models
+from odoo.osv import expression
 
 
 class DocumensoSigningTemplateSigner(models.Model):
@@ -71,3 +72,58 @@ class DocumensoSigningTemplateSigner(models.Model):
         "  env.ref('base.res_partner_1')\n"
         "  env['res.partner'].browse(42)",
     )
+
+    def name_get(self):
+        """Build a meaningful display name for each signer slot.
+
+        The model has no ``name`` field, so the label is assembled from the
+        template name, the role label and the signing order.
+
+        :return: list of ``(id, display_name)`` tuples.
+        :rtype: list
+        """
+        result = []
+        for record in self:
+            roles = dict(record._fields["role"]._description_selection(record.env))
+            name = "%s - %s (%s)" % (
+                record.template_id.name or "/",
+                roles.get(record.role, ""),
+                record.signing_order,
+            )
+            result.append((record.id, name))
+        return result
+
+    @api.model
+    def _name_search(
+        self, name, args=None, operator="ilike", limit=100, name_get_uid=None
+    ):
+        """Search signer slots by template name or signature anchor.
+
+        Negative operators and empty terms fall back to the standard search.
+
+        :param str name: text typed by the user.
+        :param list args: extra domain restricting the search.
+        :param str operator: comparison operator applied to the fields.
+        :param int limit: maximum number of records returned.
+        :param int name_get_uid: user used to check access rights.
+        :return: matching record ids, as expected by ``name_search``.
+        :rtype: list
+        """
+        if not name or operator in expression.NEGATIVE_TERM_OPERATORS:
+            return super()._name_search(
+                name,
+                args=args,
+                operator=operator,
+                limit=limit,
+                name_get_uid=name_get_uid,
+            )
+        domain = [
+            "|",
+            ("template_id.name", operator, name),
+            ("signature_anchor", operator, name),
+        ]
+        return self._search(
+            expression.AND([domain, args or []]),
+            limit=limit,
+            access_rights_uid=name_get_uid,
+        )
