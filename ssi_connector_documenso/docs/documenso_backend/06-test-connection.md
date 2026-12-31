@@ -1,6 +1,6 @@
 # Test Connection on Documenso Backend
 
-> **Module:** ssi_connector_documenso\
+> **Module:** `ssi_connector_documenso`\
 > **Model:** `documenso.backend`\
 > **Menu:** Connector > Documenso > Documenso Configuration > Backends\
 > **Actor:** user in group `Connector Manager` (`connector.group_connector_manager`)\
